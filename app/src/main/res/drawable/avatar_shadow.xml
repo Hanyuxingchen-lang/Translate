@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 阴影层：更大、更明显 -->
+    <item
+        android:width="170dp"
+        android:height="170dp">
+        <shape android:shape="oval">
+            <solid android:color="#88000000" />
+        </shape>
+    </item>
+
+    <!-- 白色边框层 -->
+    <item
+        android:top="4dp"
+        android:left="4dp"
+        android:bottom="4dp"
+        android:right="4dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>

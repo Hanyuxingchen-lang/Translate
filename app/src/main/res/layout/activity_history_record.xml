@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/app"
+    android:padding="16dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="翻译诊断历史记录"
+        android:gravity="center"
+        android:textSize="30sp"
+        android:textColor="#779649"
+        android:textStyle="bold"
+        android:paddingBottom="10dp"
+        />
+
+    <!-- 垂直滚动的历史记录列表（核心：ScrollView + LinearLayout） -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:id="@+id/ll_history_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="10dp"
+            /> <!-- 记录之间的间距 -->
+    </ScrollView>
+
+</LinearLayout>

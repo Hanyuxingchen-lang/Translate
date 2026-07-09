@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <resources>
+        <!-- 语言选择数组 -->
+        <string-array name="language_list">
+            <item>汉语</item>
+            <item>英语</item>
+            <item>法语</item>
+            <item>俄语</item>
+        </string-array>
+    </resources>
+
+

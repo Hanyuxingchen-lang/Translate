@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Translate" parent="Theme.Material3.DayNight">
+        <!-- 保留你的主色调配置 -->
+        <item name="colorPrimary">#87a6d5</item>
+        <!-- 手动隐藏ActionBar（替代NoActionBar主题的作用） -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <!-- 可选：如果需要统一Spinner样式，可添加以下配置 -->
+        <item name="android:spinnerStyle">@android:style/Widget.Spinner</item>
+        <item name="colorPrimaryVariant">@color/blue_3a86ff</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/red_ff3b30</item>
+        <item name="colorSecondaryVariant">@color/red_cc2e24</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.Translate" parent="Base.Theme.Translate" />
+
+    <!-- 取消继承主题tint -->
+    <style name="NoTintButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@null</item> <!-- 全局清空tint -->
+        <item name="android:backgroundTint">@null</item> <!-- 兼容旧版本 -->
+        <item name="backgroundColor">@null</item> <!-- 清空默认背景色 -->
+        <item name="elevation">0dp</item> <!-- 可选：去掉阴影 -->
+    </style>
+
+</resources>

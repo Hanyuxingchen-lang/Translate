@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#ffffff"/>
+    <corners android:radius="12dp"/>
+    <!-- 1. 边框设置：宽度（dp）+ 颜色 -->
+    <stroke
+        android:width="3dp"
+        android:color="#779649" /> <!-- 边框颜色（紫色示例，可改#000000黑色、#FFFFFF白色等） -->
+</shape>

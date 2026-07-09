@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 去掉外层HorizontalScrollView，Item本身是一行，列水平排列 -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:divider="?android:attr/dividerHorizontal"
+    android:showDividers="middle"
+    android:padding="8dp">
+
+    <!-- 关键词列 -->
+<TextView
+android:id="@+id/tvKey"
+android:layout_width="100dp"
+android:layout_height="wrap_content"
+android:textSize="16sp"
+android:gravity="center"
+android:textColor="#333"
+android:background="#779649"
+android:hint="-"/>
+
+    <!-- 中国文化含义 -->
+<TextView
+android:id="@+id/tvChina"
+android:layout_width="200dp"
+    android:layout_height="wrap_content"
+android:textSize="16sp"
+android:gravity="center"
+android:textColor="#333"
+android:background="#e8e8e8"
+android:hint="-"/>
+
+    <!-- 英国文化含义 -->
+<TextView
+android:id="@+id/tvEngland"
+android:layout_width="200dp"
+    android:layout_height="wrap_content"
+android:background="#779649"
+android:gravity="center"
+android:hint="-"
+android:textColor="#333"
+android:textSize="16sp" />
+
+    <!-- 美国文化含义 -->
+<TextView
+android:id="@+id/tvAmerica"
+android:layout_width="200dp"
+    android:layout_height="wrap_content"
+android:textSize="16sp"
+android:gravity="center"
+android:textColor="#333"
+android:background="#e8e8e8"
+android:hint="-"/>
+
+    <!-- 俄国文化含义 -->
+<TextView
+android:id="@+id/tvRussia"
+android:layout_width="200dp"
+    android:layout_height="wrap_content"
+android:textSize="16sp"
+android:gravity="center"
+android:textColor="#333"
+android:background="#779649"
+android:hint="-"/>
+
+    <!-- 法国文化含义 -->
+   <TextView
+     android:id="@+id/tvFrance"
+     android:layout_width="200dp"
+     android:layout_height="wrap_content"
+     android:textSize="16sp"
+      android:gravity="center"
+      android:textColor="#333"
+        android:background="#e8e8e8"
+      android:hint="-"/>
+
+    </LinearLayout>

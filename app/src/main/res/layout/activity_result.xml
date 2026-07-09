@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/app">
+
+    <!-- 返回按钮 -->
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="返回"
+        android:textSize="14sp"
+        android:textColor="#ffffff"
+        android:backgroundTint="#779649"
+        android:layout_marginBottom="5dp"/>
+
+    <!-- 评测标题 -->
+    <TextView
+        android:id="@+id/tv_language_show"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="英语 发音评测"
+        android:textSize="22sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- ====================== 【新增：发音对比】 ====================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#ffffff"
+        android:padding="15dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/tv_standard_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="标准文本：Hello"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_user_voice_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="你的发音：Hello"
+            android:textSize="15sp"
+            android:textColor="#779649"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <!-- 总分展示 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#ffffff"
+        android:padding="20dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="整体评分"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#666666"/>
+
+        <TextView
+            android:id="@+id/tv_overall_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="90"
+            android:textSize="60sp"
+            android:textColor="#779649"
+            android:textStyle="bold"
+            android:layout_marginVertical="10dp"/>
+
+        <TextView
+            android:id="@+id/tv_suggestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="良好：发音较标准，语调自然，仅少量细节可进一步优化"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:maxWidth="300dp"/>
+    </LinearLayout>
+
+    <!-- 三维度评分（准确度、语调、语速） -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#ffffff"
+        android:padding="15dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="准确度"
+                android:textSize="14sp"
+                android:textColor="#666666"/>
+            <TextView
+                android:id="@+id/tv_accuracy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="88 分"
+                android:textSize="20sp"
+                android:textColor="#779649"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="40dp"
+            android:background="#eeeeee"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="语调"
+                android:textSize="14sp"
+                android:textColor="#666666"/>
+            <TextView
+                android:id="@+id/tv_tone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="92 分"
+                android:textSize="20sp"
+                android:textColor="#779649"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="40dp"
+            android:background="#eeeeee"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="语速"
+                android:textSize="14sp"
+                android:textColor="#666666"/>
+            <TextView
+                android:id="@+id/tv_speed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="89 分"
+                android:textSize="20sp"
+                android:textColor="#779649"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 逐词分析标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="逐词发音分析"
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_marginBottom="5dp"/>
+
+    <!-- 逐词分析列表（RecyclerView） -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_words"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#ffffff"
+        android:padding="10dp"
+        android:elevation="3dp"/>
+
+    <!-- 无单词时提示 -->
+    <TextView
+        android:id="@+id/tv_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="无逐词分析数据"
+        android:textSize="16sp"
+        android:textColor="#999999"
+        android:gravity="center"
+        android:visibility="gone"/>
+
+</LinearLayout>

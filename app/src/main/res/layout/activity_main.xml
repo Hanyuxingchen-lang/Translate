@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <!-- 根布局 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/app"
+    >
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/applogo" />
+    <!-- 用户名  密码  登录 -->
+    <LinearLayout
+        android:layout_width="227dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="80dp"
+        android:layout_marginBottom="1dp"
+        android:orientation="horizontal"
+        android:paddingTop="1dp">
+
+        <LinearLayout
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/login_username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_border"
+                android:hint="@string/yonghuming"
+                android:inputType="text"
+                android:maxLength="50"
+                android:maxLines="1"
+                android:padding="12dp"
+                android:textColor="#333333"
+                android:textColorHint="#779649"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/login_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/edittext_border"
+                android:hint="@string/password"
+                android:inputType="textPassword"
+                android:maxLength="50"
+                android:maxLines="1"
+                android:padding="12dp"
+                android:textColor="#333333"
+                android:textColorHint="#779649"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/signina"
+            style="@style/NoTintButtonStyle"
+            android:layout_width="57dp"
+            android:layout_height="109dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/button_border_radius"
+            android:backgroundTint="@null"
+            android:text="@string/signin"
+            android:textColor="#779649"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+
+    <!-- 还没有账号 注册 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/meizhanghao"
+            android:textSize="15sp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/zhuce"
+            android:layout_marginStart="20dp"
+            android:textColor="#779649"
+            android:clickable="true"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="@string/zhuce"/>
+    </LinearLayout>
+
+    <!-- 微信 qq 微博 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="5dp">
+        <ImageButton
+            android:id="@+id/btn_weixin"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="90dp"
+            android:background="@null"
+            android:src="@drawable/weixin"
+            android:scaleType="fitCenter"/>
+        <ImageButton
+            android:id="@+id/btn_qq"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:background="@null"
+            android:src="@drawable/qq"
+            android:scaleType="fitCenter"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="备案号：辽ICP备2026003142号-2A"
+        android:textSize="15sp"
+        />
+
+</LinearLayout>

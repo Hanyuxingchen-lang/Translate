@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- 1. 圆角设置（数值越大，圆角越明显） -->
+    <corners android:radius="20dp" />
+
+    <!-- 2. 可选：背景色（若需要纯色背景，可添加；若只需图片圆角，可注释） -->
+    <solid android:color="#FFFFFF" />
+
+    />
+</shape>

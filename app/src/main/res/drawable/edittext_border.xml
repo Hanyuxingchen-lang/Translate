@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <stroke
+        android:width="2dp"
+        android:color="#779649"/> <!-- 景泰蓝边框 -->
+    <!-- 圆角 -->
+    <corners android:radius="10dp"/>
+    <!-- 内边距（与EditText的padding区分，这里是边框内的间距） -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+    <solid android:color="#Fcfef3" />
+
+
+</shape>

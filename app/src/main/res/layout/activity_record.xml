@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="50dp"
+    android:gravity="center"
+    android:background="@drawable/app">
+
+    <!-- 语言选择下拉框 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="选择语言："
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#333333"/>
+
+        <Spinner
+            android:id="@+id/sp_language"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginStart="10dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:paddingHorizontal="10dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+    <!-- 文本输入框（输入要评测的句子） -->
+    <!-- 文本输入框（输入要评测的句子） -->
+    <EditText
+        android:id="@+id/et_input_text"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="请输入要评测的句子..."
+        android:padding="15dp"
+        android:textSize="16sp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 播放标准发音按钮 -->
+    <Button
+        android:id="@+id/btn_play_standard"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="播放标准发音"
+        android:textSize="18sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:backgroundTint="#779649"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 录音相关 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tv_record_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="点击开始录音"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btn_toggle_record"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:text="开始录音"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:backgroundTint="#779649"
+            android:elevation="5dp"
+            android:gravity="center"
+            android:lines="2"/>
+
+        <TextView
+            android:id="@+id/tv_wave_tip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:textColor="#779649"
+            android:layout_marginTop="12dp"
+            android:letterSpacing="0.03"
+            android:visibility="gone"
+            />
+    </LinearLayout>
+
+</LinearLayout>

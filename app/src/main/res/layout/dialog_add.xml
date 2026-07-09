@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/et_key"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="关键词"/>
+    <EditText
+        android:id="@+id/et_china"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="中国文化含义"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/et_england"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="英国文化含义"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/et_america"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="美国文化含义"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/et_russia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="俄国文化含义"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:id="@+id/et_france"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="法国文化含义"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

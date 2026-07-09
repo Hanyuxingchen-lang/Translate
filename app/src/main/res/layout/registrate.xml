@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/app"
+    android:gravity="center"
+    >
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="195dp"
+        android:src="@drawable/firstpage" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="75dp"
+        android:paddingRight="75dp"
+        android:paddingTop="45dp"
+        >
+        <EditText
+            android:id="@+id/input_edit_texta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_border"
+            android:hint="@string/yonghuming"
+            android:inputType="text"
+            android:maxLength="50"
+            android:maxLines="1"
+            android:padding="12dp"
+            android:textColor="#333333"
+            android:textColorHint="#779649"
+            android:textSize="12sp" />
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_border"
+            android:hint="@string/passworda"
+            android:inputType="text"
+            android:maxLength="50"
+            android:maxLines="1"
+            android:padding="12dp"
+            android:textColor="#333333"
+            android:textColorHint="#779649"
+            android:textSize="12sp" />
+            />
+        <EditText
+            android:id="@+id/querenpassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_border"
+            android:hint="@string/querenmima"
+            android:inputType="text"
+            android:maxLength="50"
+            android:maxLines="1"
+            android:padding="12dp"
+            android:textColor="#333333"
+            android:textColorHint="#779649"
+            android:textSize="12sp" />
+        />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:paddingLeft="45dp"
+        android:paddingRight="45dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/zhucejitongyi"
+            android:textSize="10sp"
+            />
+        <TextView
+            android:id="@+id/tv_open_doc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/zhucexieyi"
+            android:textSize="12sp"
+            android:textColor="#779649"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:linksClickable="true"
+        />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:paddingTop="1dp"
+        android:paddingBottom="5dp"
+        android:paddingLeft="45dp"
+        android:paddingRight="45dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/and"
+            android:textSize="10sp"
+            />
+        <TextView
+            android:id="@+id/tv_open_doca"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/yinsizhengce"
+            android:textSize="12sp"
+            android:textColor="#779649"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:linksClickable="true"
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/signinb"
+        style="@style/NoTintButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="80dp"
+        android:layout_marginEnd="80dp"
+        android:backgroundTint="#779649"
+        android:text="注册"
+        android:textColor="#ffffff"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="10dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:text="已有账号？" />
+        <TextView
+            android:id="@+id/denglu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:linksClickable="true"
+            android:text="《登录》"
+            android:textColor="#779649"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:focusable="true" />
+    </LinearLayout>
+
+
+</LinearLayout>
+
